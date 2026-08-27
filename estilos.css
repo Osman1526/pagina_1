@@ -1,0 +1,28 @@
+*{
+}
+body{
+    background-color: gray;
+    font-family: Georgia, 'Times New Roman' Times, serif;
+    text-align: center;
+}
+img{
+    height: 250px;
+    width: 500px;
+}
+header{
+    background-color: beige;
+    height: 200px;
+    text-align: center;
+    font-size: 75px;
+}
+footer{
+    background-color: azure;
+    height: 200px;
+    text-align: center;
+    font-size: 200px;
+}
+p{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    text-align: center;
+}
